@@ -1,0 +1,15 @@
+*.py linguist-language=Python
+*.md linguist-language=Markdown
+*.json linguist-language=JSON
+*.yaml linguist-language=YAML
+*.yml linguist-language=YAML
+*.sh linguist-language=Shell
+Dockerfile linguist-language=Dockerfile
+Makefile linguist-language=Makefile
+*.ipynb linguist-language=Jupyter Notebook
+*.sage linguist-language=Sage
+.qasm linguist-language=OpenQASM
+requirements.txt linguist-language=Python
+setup.py linguist-language=Python
+.gitattributes linguist-language=Git Attributes
+.github/workflows/.yml linguist-language=GitHub Actions

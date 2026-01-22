@@ -1,0 +1,25 @@
+version: '3.8'
+
+services:
+dynamiqed:
+build: .
+volumes:
+- ./data:/app/data
+- ./results:/app/results
+command: python -m dynamiqed.cli --help
+
+jupyter:
+image: jupyter/datascience-notebook:latest
+ports:
+- "8888:8888"
+volumes:
+- ./examples:/home/jovyan/examples
+- ./data:/home/jovyan/data
+environment:
+- JUPYTER_ENABLE_LAB=yes
+
+benchmark:
+build: .
+command: python src/dynamiqed/benchmark.py
+volumes:
+- ./benchmark_results:/app/benchmark_results

@@ -1,0 +1,7 @@
+numpy>=1.23
+matplotlib>=3.7
+stim>=1.15
+networkx>=3.0
+qiskit>=1.0
+scipy>=1.10
+pytest>=7.0

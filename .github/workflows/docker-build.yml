@@ -1,0 +1,23 @@
+name: Docker Build
+
+on:
+push:
+branches: [ main ]
+pull_request:
+branches: [ main ]
+
+jobs:
+build:
+runs-on: ubuntu-latest
+
+text
+steps:
+- uses: actions/checkout@v4
+
+- name: Build Docker image
+  run: |
+    docker build -t dynamiqed:latest .
+
+- name: Run tests in Docker
+  run: |
+    docker run dynamiqed:latest python -m pytest tests/
