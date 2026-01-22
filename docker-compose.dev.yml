@@ -1,0 +1,27 @@
+version: '3.8'
+
+services:
+  dynamiqed:
+    build:
+      context: .
+      dockerfile: Dockerfile.dev
+    volumes:
+      - ./src:/app/src
+      - ./tests:/app/tests
+    command: python -m pytest tests/ -v
+  
+  jupyter:
+    image: jupyter/datascience-notebook:latest
+    ports:
+      - "8888:8888"
+    volumes:
+      - ./examples:/home/jovyan/examples
+    environment:
+      - JUPYTER_ENABLE_LAB=yes
+      - JUPYTER_TOKEN=quantum
+  
+  benchmark:
+    build: .
+    command: bash scripts/benchmark.sh
+    volumes:
+      - ./results:/app/results

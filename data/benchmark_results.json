@@ -1,0 +1,30 @@
+{
+  "experiment": "dynamic_vs_static",
+  "date": "2024-01-22",
+  "parameters": {
+    "qubits": 27,
+    "distance": 7,
+    "error_rate": 0.001
+  },
+  "results": {
+    "static": {
+      "spacetime_volume": 1471,
+      "detection_rate": 0.333,
+      "logical_error_rate": 2.1e-5,
+      "compilation_time_ms": 0.14
+    },
+    "dynamic": {
+      "spacetime_volume": 1051,
+      "detection_rate": 0.234,
+      "logical_error_rate": 2.3e-5,
+      "compilation_time_ms": 0.17,
+      "improvement_percent": 28.6
+    }
+  },
+  "hardware": "ThinkPad P14s Gen5 AMD, 32GB RAM",
+  "software": {
+    "python": "3.12.7",
+    "stim": "1.15.0",
+    "numpy": "1.26.4"
+  }
+}

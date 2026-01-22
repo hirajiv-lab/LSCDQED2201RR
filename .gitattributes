@@ -1,15 +1,28 @@
+# Language detection
 *.py linguist-language=Python
-*.md linguist-language=Markdown
-*.json linguist-language=JSON
+*.sh linguist-language=Shell
+*.sage linguist-language=Sage
+*.qasm linguist-language=OpenQASM
 *.yaml linguist-language=YAML
 *.yml linguist-language=YAML
-*.sh linguist-language=Shell
+*.json linguist-language=JSON
+*.tex linguist-language=TeX
+*.bib linguist-language=BibTeX
+*.cpp linguist-language=C++
+*.hpp linguist-language=C++
+*.h linguist-language=C++
+*.rs linguist-language=Rust
+*.jl linguist-language=Julia
+*.m linguist-language=MATLAB
 Dockerfile linguist-language=Dockerfile
 Makefile linguist-language=Makefile
 *.ipynb linguist-language=Jupyter Notebook
-*.sage linguist-language=Sage
-.qasm linguist-language=OpenQASM
+*.md linguist-language=Markdown
 requirements.txt linguist-language=Python
 setup.py linguist-language=Python
-.gitattributes linguist-language=Git Attributes
-.github/workflows/.yml linguist-language=GitHub Actions
+Cargo.toml linguist-language=TOML
+*.toml linguist-language=TOML
+
+# Exclude large files
+data/*.bin linguist-detectable=false
+results/*.h5 linguist-detectable=false

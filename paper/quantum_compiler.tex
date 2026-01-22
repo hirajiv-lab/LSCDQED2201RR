@@ -1,0 +1,39 @@
+\documentclass[twocolumn]{article}
+\usepackage{amsmath}
+\usepackage{hyperref}
+
+\title{Adaptive Lattice Surgery: Dynamic Error Detection Scheduling}
+\author{Quantum Compilation Research Group}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+We present DynamiQED, a compiler that reduces spacetime overhead in surface code implementations by 28.6\% through dynamic error detection scheduling...
+\end{abstract}
+
+\section{Introduction}
+Quantum error correction is essential for fault-tolerant quantum computing...
+
+\section{Method}
+Our dynamic scheduling algorithm uses adaptive threshold $\tau = f(\varepsilon_{\text{hist}}, s_{\text{quality}})$...
+
+\section{Results}
+\begin{table}[h]
+\centering
+\begin{tabular}{lccc}
+\hline
+Metric & Static & Dynamic & Improvement \\
+\hline
+Spacetime volume & 1471 & 1051 & 28.6\% \\
+Detection rate & 33.3\% & 23.4\% & 29.1\% \\
+\hline
+\end{tabular}
+\end{table}
+
+\section{Conclusion}
+Dynamic error detection provides significant overhead reduction...
+
+\section*{Code Availability}
+\url{https://github.com/hirajiv-lab/LSCDQED2201RR}
+\end{document}
